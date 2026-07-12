@@ -3,21 +3,21 @@
   padding: 0;
   box-sizing: border-box;
 }
-
+.header {
+  max-width: 1200px;
+  width: 50%;
+  flex-wrap: wrap;
+}
 .main-header,
-hero-body,
-booking-panel {
-  width: 100%;
+.hero-body,
+.booking-panel {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+
 .main-header {
-  max-width: auto;
-  width: 100%;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.1)),
     url("images/img1.jpg");
-  background-size: cover;
-  /* background-position: top center; */
   background-position: right 35% bottom 45%;
   background-size: cover;
   background-repeat: no-repeat;
@@ -48,6 +48,7 @@ booking-panel {
       font-weight: 700;
     }
   }
+
   .nav-links {
     ul {
       list-style: none;
@@ -67,6 +68,7 @@ booking-panel {
       &:hover {
         color: #ffffff;
       }
+
       &::after {
         content: "";
         position: absolute;
@@ -79,6 +81,7 @@ booking-panel {
         transform-origin: bottom left;
         transition: transform 0.3s ease;
       }
+
       &.active::after,
       &:hover::after {
         transform: scaleX(1);
@@ -116,6 +119,7 @@ booking-panel {
       }
     }
   }
+
   .hero-body {
     padding: 80px 100px 0 100px;
     display: flex;
@@ -138,36 +142,40 @@ booking-panel {
         font-weight: 400;
       }
     }
-    .hero-dots {
-      display: flex;
-      flex-direction: column;
-      gap: 15px;
+  }
+  .hero-dots {
+    position: absolute;
+    right: 40px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 
-      .dot {
-        width: 8px;
-        height: 8px;
-        background-color: rgba(255, 255, 255, 0.5);
-        border-radius: 50%;
-        cursor: pointer;
-        transition: all 0.3s ease;
+    .dot {
+      width: 8px;
+      height: 8px;
+      background-color: rgba(255, 255, 255, 0.5);
+      border-radius: 50%;
+      cursor: pointer;
+      transition: all 0.3s ease;
 
-        &.active {
-          background-color: #ff7350;
-          transform: scale(1.3);
-        }
+      &.active {
+        background-color: #ff7350;
+        transform: scale(1.3);
+      }
 
-        &:hover {
-          background-color: #ffffff;
-        }
+      &:hover {
+        background-color: #ffffff;
       }
     }
   }
   .booking-panel {
     position: absolute;
-    bottom: -60px;
-    left: 10%;
-    transform: translateX(-10%);
-    width: calc(100% - 200 px);
+    bottom: 70px;
+    left: 40%;
+    transform: translateX(-50%);
+    width: calc(80% - 170px);
     max-width: 1150px;
     background-color: #ffffff;
     display: flex;
@@ -200,8 +208,10 @@ booking-panel {
           margin-bottom: 8px;
           font-weight: 600;
         }
+
         select,
-        input[type="date"] {
+        input[type="date"],
+        input {
           border: none;
           outline: none;
           font-size: 16px;
@@ -212,20 +222,6 @@ booking-panel {
           cursor: pointer;
           appearance: none;
           font-family: inherit;
-        }
-        /* .select-wrapper {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          position: relative; */
-        input {
-          border: none;
-          outline: none;
-          font-size: 16px;
-          color: #2c2c2c;
-          font-weight: 500;
-          background: transparent;
-          width: 100%;
         }
 
         .select-wrapper {
@@ -241,6 +237,7 @@ booking-panel {
         }
       }
     }
+
     .book-btn {
       background-color: #ff7350;
       border: none;
