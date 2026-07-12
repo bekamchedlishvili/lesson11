@@ -3,8 +3,96 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>lesson11</title>
+    <title>Travellian</title>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <header class="main-header">
+      <div class="header-content">
+        <div class="logo">
+          <img src="images/vector.png" alt="vector" class="header-logo" />
+          <h1>Travellian</h1>
+        </div>
+
+        <nav class="nav-links">
+          <ul>
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Explore</a></li>
+            <li><a href="#">Travel</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </nav>
+
+        <div class="login-signup">
+          <a href="#" class="login">Login</a>
+          <a href="#" class="signup">Sign Up</a>
+        </div>
+
+        <img src="images/burger.png" alt="Menu" class="burger-icon" />
+      </div>
+
+      <div class="hero-body">
+        <div class="hero-text">
+          <h2>Start your unforgettable<br />journey with us.</h2>
+          <p>The best travel for your journey begins now</p>
+        </div>
+      </div>
+
+      <div class="hero-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+
+      <div class="booking-panel">
+        <div class="search-fields">
+          <div class="field">
+            <label>Destination</label>
+            <div class="select-wrapper">
+              <select>
+                <option value="dubai">Dubai, UAE</option>
+                <option value="paris">Paris, France</option>
+                <option value="new-york">New York, USA</option>
+                <option value="tokyo">Tokyo, Japan</option>
+                <option value="rome">Rome, Italy</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label>Person</label>
+            <div class="select-wrapper">
+              <select>
+                <option value="1">1 Person</option>
+                <option value="2">2 Persons</option>
+                <option value="3">3 Persons</option>
+                <option value="4">4 Persons</option>
+              </select>
+              <span class="arrow">▼</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Check In</label>
+            <div class="select-wrapper">
+              <input type="date" value="" />
+              <span class="arrow">▼</span>
+            </div>
+          </div>
+          <div class="field">
+            <label>Check Out</label>
+            <div class="select-wrapper">
+              <input type="date" value="" />
+              <span class="arrow">▼</span>
+            </div>
+          </div>
+        </div>
+        <button class="book-btn">
+          <span>Book<br />Now</span>
+          <span class="btn-arrow">→</span>
+        </button>
+      </div>
+    </header>
+  </body>
 </html>
