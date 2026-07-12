@@ -379,13 +379,21 @@
     }
   }
 }
+.top-section
+{
+  align-items: center;
+  padding: 50px 70px 0;
+}
 .display
 {
   font-size: 32px;
-  color:#172432 ;
-  padding-top: 50px;
-  padding-left: 70px;
+  color:#172432;
   font-weight: normal;
+  padding: 0;
+}
+h1
+{
+  margin-left: 70px;
 }
 .line{
     width:220px;
@@ -404,21 +412,18 @@ p
 }
 .button
 {
-  display:flex;
-  gap:7px;
-  margin-top: 40px;
-  justify-content: flex-end;
-  margin-right: 400px;
+   display: flex;
+   padding-top: 40px;
+   gap: 10px;
+   justify-content: flex-end;
 }
-button
+.button button
 {
-   width:40px;
-   height:40px;
-   border-radius:8px;
-   font-size:30px;
-   cursor:pointer;
-   border: none;
-   
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;  
+    border: none;
+    
 }
 .prev
 {
@@ -433,22 +438,22 @@ button
 .section
 {
    display: flex;
-   gap:18px;
-   overflow:hidden;
-   padding: 5px;
-}
-section img
-{ 
-  border-radius: 26px;
-  padding: 40px;
-  padding-left: 70px;
+   gap: 30px;
+   margin-top: 40px;
 
+}
+.card
+{
+   width: 300px;
+   height: 300px;
+   
 }
 .img-box
 {
-   width: 300px;
-   height: auto;
-   padding-right: 30px;
-   padding-left: 50px;
-   margin: 30px;
-}
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   margin-left: 150px;
+   border-radius: 5px;
+  }
+  
