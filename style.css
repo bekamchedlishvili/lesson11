@@ -379,3 +379,76 @@
     }
   }
 }
+.display
+{
+  font-size: 32px;
+  color:#172432 ;
+  padding-top: 50px;
+  padding-left: 70px;
+  font-weight: normal;
+}
+.line{
+    width:220px;
+    height:2px;
+    background:#FF7757;
+    margin:12px 0 18px;
+    margin-left: 70px;
+
+}
+p
+{
+  padding-left: 70px;
+  font-size: 16px;
+  color:#767E86 ;
+  padding-top: 25px;
+}
+.button
+{
+  display:flex;
+  gap:7px;
+  margin-top: 40px;
+  justify-content: flex-end;
+  margin-right: 400px;
+}
+button
+{
+   width:40px;
+   height:40px;
+   border-radius:8px;
+   font-size:30px;
+   cursor:pointer;
+   border: none;
+   
+}
+.prev
+{
+  background-color:#172432 ;
+  color: white;
+}
+.next
+{
+  background-color:#FF7757 ;
+  color: white;
+}
+.section
+{
+   display: flex;
+   gap:18px;
+   overflow:hidden;
+   padding: 5px;
+}
+section img
+{ 
+  border-radius: 26px;
+  padding: 40px;
+  padding-left: 70px;
+
+}
+.img-box
+{
+   width: 300px;
+   height: auto;
+   padding-right: 30px;
+   padding-left: 50px;
+   margin: 30px;
+}
